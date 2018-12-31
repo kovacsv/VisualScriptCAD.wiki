@@ -19,7 +19,7 @@ You can build with Visual Studio by following these steps.
 * Build VisualScriptCAD:
   * Set the following environment variables:
     *  `WXWIDGETS_DIR`: the wxWidgets installation directory (by default C:\wxWidgets-3.1.2)
-    *  `BOOST_INCLUDEDIR`: the boost directory (e.g. C:\boost_1_69_0)
+    *  `BOOST_INCLUDEDIR`: the boost directory (by default C:\boost_1_69_0)
     *  `CGAL_DIR`: the CGAL installation directory (by default C:\CGAL-4.13)
     *  `VSE_DEVKIT_DIR`: the VisualScriptEngine development kit directory (the DevKit folder next to the generated solution)
   * Generate the project with cmake and build it.
