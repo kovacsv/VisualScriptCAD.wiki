@@ -17,7 +17,7 @@ You can build with Visual Studio by following these steps.
   * Generate the project with cmake, and build it with Debug/x64 and Release/x64 configuration.
   * Build the `INSTALL` project for both configurations.
 * Build [VisualScriptEngineWxWidgets](https://github.com/kovacsv/VisualScriptEngineWxWidgets):
-  * [Download the latest version of VisualScriptEngineWxWidgetsfrom here](https://github.com/kovacsv/VisualScriptEngineWxWidgets/archive/master.zip).
+  * [Download the latest version of VisualScriptEngineWxWidgets from here](https://github.com/kovacsv/VisualScriptEngineWxWidgets/archive/master.zip).
   * Set the `WXWIDGETS_DIR` environment variable to the wxWidgets installation folder (by default C:\wxWidgets-3.1.2).
   * Generate the project with cmake, and build it with Debug/x64 and Release/x64 configuration.
   * Build the `INSTALL` project for both configurations.
